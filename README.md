@@ -26,4 +26,4 @@ Travellers often struggle to build realistic day-wise schedules that respect att
 - **Travel Disclaimer & Privacy:** Displays a warning that timings/fees must be verified before travel and collects zero personal user data.
 
 ## 7. Live App Link
-- **Streamlit Cloud URL:** [Live Travel Itinerary Planner App]([https://streamlit.app](https://travel-itinerary-planner-8lvrngz2qg5ndftrpkfyyr.streamlit.app/))
+- **Streamlit Cloud URL:** [https://streamlit.app](https://travel-itinerary-planner-8lvrngz2qg5ndftrpkfyyr.streamlit.app/)
