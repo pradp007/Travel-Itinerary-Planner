@@ -1,0 +1,85 @@
+place_id,city,attraction,type,entry_fee,visit_hours,open_days
+CHN_01,Chennai,Kapaleeshwarar Temple,Temple,50,1.5,Mon-Sun
+CHN_02,Chennai,Santhome Cathedral Basilica,Temple,0,1.0,Mon-Sun
+CHN_03,Chennai,Marina Beach,Beach,0,2.0,Mon-Sun
+CHN_04,Chennai,Government Museum Chennai,Museum,50,2.5,Sat-Thu
+CHN_05,Chennai,Fort St George,Museum,50,2.0,Sat-Thu
+CHN_06,Chennai,Edward Elliots Beach,Beach,0,2.0,Mon-Sun
+CHN_07,Chennai,Guindy National Park,Park,50,2.5,Wed-Mon
+CHN_08,Chennai,DakshinaChitra Heritage Museum,Museum,175,3.0,Wed-Mon
+CHN_09,Chennai,Semmozhi Poonga,Park,50,1.5,Wed-Mon
+CHN_10,Chennai,T Nagar Pondy Bazaar,Market,500,2.5,Mon-Sun
+CHN_11,Chennai,Valluvar Kottam,Monument,50,1.0,Mon-Sun
+CHN_12,Chennai,Birla Planetarium,Museum,100,1.5,Tue-Sun
+CHN_13,Chennai,Mylapore Tank & Markets,Market,200,1.5,Mon-Sun
+CHN_14,Chennai,VGP Universal Kingdom,Park,950,4.0,Mon-Sun
+BLR_01,Bengaluru,Lalbagh Botanical Garden,Park,50,2.5,Mon-Sun
+BLR_02,Bengaluru,Cubbon Park,Park,0,2.0,Tue-Sun
+BLR_03,Bengaluru,Bangalore Palace,Monument,240,2.0,Mon-Sun
+BLR_04,Bengaluru,Tipu Sultans Summer Palace,Monument,50,1.5,Mon-Sun
+BLR_05,Bengaluru,VV Puram Food Street,Market,350,2.0,Mon-Sun
+BLR_06,Bengaluru,ISKCON Temple Bangalore,Temple,0,1.5,Mon-Sun
+BLR_07,Bengaluru,National Gallery of Modern Art,Museum,50,2.0,Tue-Sun
+BLR_08,Bengaluru,Bannerghatta Biological Park,Park,350,4.0,Wed-Mon
+BLR_09,Bengaluru,Ulsoor Lake,Park,50,1.5,Thu-Tue
+BLR_10,Bengaluru,Commercial Street,Market,500,2.5,Mon-Sun
+BLR_11,Bengaluru,Visvesvaraya Industrial Museum,Museum,85,2.5,Mon-Sun
+BLR_12,Bengaluru,Bull Temple Dodda Basavana Gudi,Temple,0,1.0,Mon-Sun
+BLR_13,Bengaluru,Church Street & Brigade Road,Market,600,2.5,Mon-Sun
+BLR_14,Bengaluru,Sankey Tank,Park,0,1.5,Mon-Sun
+MUM_01,Mumbai,Gateway of India,Monument,0,1.0,Mon-Sun
+MUM_02,Mumbai,Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,Museum,150,2.5,Mon-Sun
+MUM_03,Mumbai,Marine Drive,Beach,0,2.0,Mon-Sun
+MUM_04,Mumbai,Elephanta Caves,Monument,300,4.0,Tue-Sun
+MUM_05,Mumbai,Colaba Causeway,Market,500,2.5,Mon-Sun
+MUM_06,Mumbai,Haji Ali Dargah,Temple,0,1.5,Mon-Sun
+MUM_07,Mumbai,Siddhivinayak Temple,Temple,0,1.5,Mon-Sun
+MUM_08,Mumbai,Sanjay Gandhi National Park,Park,100,3.5,Tue-Sun
+MUM_09,Mumbai,Juhu Beach,Beach,250,2.0,Mon-Sun
+MUM_10,Mumbai,Bandra Worli Sea Link & Bandstand,Beach,0,1.5,Mon-Sun
+MUM_11,Mumbai,Kala Ghoda Art Precinct,Museum,400,2.0,Tue-Sun
+MUM_12,Mumbai,Dr Bhau Daji Lad Museum,Museum,50,1.5,Thu-Tue
+MUM_13,Mumbai,Hanging Gardens & Kamala Nehru Park,Park,0,1.5,Mon-Sun
+MUM_14,Mumbai,Crawford Market,Market,300,1.5,Mon-Sat
+JAI_01,Jaipur,Amber Fort,Monument,100,3.0,Mon-Sun
+JAI_02,Jaipur,Hawa Mahal,Monument,50,1.0,Mon-Sun
+JAI_03,Jaipur,City Palace Jaipur,Monument,300,2.5,Mon-Sun
+JAI_04,Jaipur,Jantar Mantar,Museum,50,1.5,Mon-Sun
+JAI_05,Jaipur,Nahargarh Fort,Monument,50,2.5,Mon-Sun
+JAI_06,Jaipur,Jal Mahal,Monument,0,1.0,Mon-Sun
+JAI_07,Jaipur,Albert Hall Museum,Museum,50,2.0,Mon-Sun
+JAI_08,Jaipur,Johari Bazaar,Market,500,2.0,Mon-Sun
+JAI_09,Jaipur,Patrika Gate,Monument,0,1.0,Mon-Sun
+JAI_10,Jaipur,Birla Mandir Jaipur,Temple,0,1.5,Mon-Sun
+JAI_11,Jaipur,Jaigarh Fort,Monument,100,2.0,Mon-Sun
+JAI_12,Jaipur,Panna Meena ka Kund,Monument,0,1.0,Mon-Sun
+JAI_13,Jaipur,Central Park Jaipur,Park,0,1.5,Mon-Sun
+JAI_14,Jaipur,Chokhi Dhani Village Fair,Market,900,3.5,Mon-Sun
+DEL_01,Delhi,Red Fort,Monument,50,2.5,Tue-Sun
+DEL_02,Delhi,Jama Masjid,Temple,0,1.5,Mon-Sun
+DEL_03,Delhi,Chandni Chowk Food Walk,Market,400,2.0,Mon-Sat
+DEL_04,Delhi,Qutub Minar,Monument,50,2.0,Mon-Sun
+DEL_05,Delhi,Humayuns Tomb,Monument,50,2.0,Mon-Sun
+DEL_06,Delhi,India Gate & Kartavya Path,Monument,0,2.0,Mon-Sun
+DEL_07,Delhi,Lotus Temple,Temple,0,1.5,Tue-Sun
+DEL_08,Delhi,Lodhi Garden,Park,0,2.0,Mon-Sun
+DEL_09,Delhi,Akshardham Temple,Temple,0,3.0,Tue-Sun
+DEL_10,Delhi,Dilli Haat INA,Market,100,2.5,Mon-Sun
+DEL_11,Delhi,Agrasen ki Baoli,Monument,0,1.0,Mon-Sun
+DEL_12,Delhi,National Museum New Delhi,Museum,50,2.5,Tue-Sun
+DEL_13,Delhi,Hauz Khas Village & Deer Park,Park,500,2.5,Mon-Sun
+DEL_14,Delhi,Gurudwara Bangla Sahib,Temple,0,1.5,Mon-Sun
+COK_01,Kochi,Fort Kochi Beach & Chinese Fishing Nets,Beach,0,1.5,Mon-Sun
+COK_02,Kochi,Mattancherry Palace,Museum,20,1.5,Sat-Thu
+COK_03,Kochi,Paradesi Synagogue & Jew Town,Temple,20,2.0,Sun-Thu
+COK_04,Kochi,St Francis Church,Temple,0,1.0,Mon-Sun
+COK_05,Kochi,Santa Cruz Cathedral Basilica,Temple,0,1.0,Mon-Sun
+COK_06,Kochi,Kerala Kathakali Centre,Museum,350,2.0,Mon-Sun
+COK_07,Kochi,Marine Drive Kochi,Beach,0,1.5,Mon-Sun
+COK_08,Kochi,Hill Palace Museum,Museum,50,2.5,Tue-Sun
+COK_09,Kochi,Cherai Beach,Beach,0,3.0,Mon-Sun
+COK_10,Kochi,Indo-Portuguese Museum,Museum,50,1.5,Tue-Sun
+COK_11,Kochi,Princess Street Cafes,Market,450,2.0,Mon-Sun
+COK_12,Kochi,Mangalavanam Bird Sanctuary,Park,0,1.5,Mon-Sun
+COK_13,Kochi,Bolgatty Palace & Island,Monument,100,2.0,Mon-Sun
+COK_14,Kochi,Broadway Spice Market,Market,300,1.5,Mon-Sat
